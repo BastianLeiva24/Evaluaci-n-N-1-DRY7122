@@ -1,0 +1,10 @@
+nombre = input("Ingrese nombre: Bastian ")
+apellido = input("Ingrese apellido: Leiva ")
+codigo = input("Ingrese código-sección: 003D ")
+sede = input("Ingrese sede: Duoc PLaza Vespucio ")
+
+print("\n--- DATOS INGRESADOS ---")
+print("Nombre:Bastian", nombre)
+print("Apellido:Leiva", apellido)
+print("Código:003D", codigo)
+print("Sede:Duoc Plaza Vespucio", sede)
